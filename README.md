@@ -83,7 +83,7 @@ fig.show()
 ```
 
 This overlays detected card polygons and parsed names on the image.
-
+![alt text](asset/example.png)
 ---
 
 ## Parser Pipeline Overview
